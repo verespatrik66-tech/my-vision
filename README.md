@@ -12,7 +12,7 @@ Mobilalkalmazás-terv alkotóknak: készítsd el a saját portfóliódat, és n�
 
 ## Az ötlet
 
-3D artistként a munkáim nagy része videó, render és animáció. Olyan helyet terveztem nekik, ami telefonon is jól nézhető, és nemcsak a kész képet mutatja meg, hanem azt is, hogyan készült.
+3D artistként fontosnak tartom, hogy a művészek egy egyszerű felületen készíthessék el a portfóliójukat, és inspirációként megnézhessék egymás munkáit.
 
 Ebből lett a My Vision. Az első portfólió benne a sajátom, ezen próbálom ki, hogyan működik az app.
 
