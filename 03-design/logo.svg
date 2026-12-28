@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="116.5 174 160 160" fill="none">
+<defs>
+<linearGradient id="iris" x1="164" y1="221" x2="229" y2="287" gradientUnits="userSpaceOnUse"><stop stop-color="#7B2FF7"/><stop offset="1" stop-color="#F107A3"/></linearGradient>
+</defs>
+<g id="My Vision logo">
+<rect id="Logo hatter" x="116.5" y="174" width="160" height="160" rx="38" fill="#1F1F1F"/>
+<path id="Szem" d="M134.5 254C151 227 172 213 196.500 213C221 213 242 227 258.500 254C242 281 221 295 196.500 295C172 295 151 281 134.500 254Z" fill="#FFFFFF"/>
+<circle id="Irisz" cx="196.500" cy="254" r="33" fill="url(#iris)"/>
+<path id="Kocka teteje" d="M196.500 235L213 244.500L196.500 254L180 244.500Z" fill="#FFFFFF"/>
+<path id="Kocka bal" d="M180 244.500L196.500 254V273L180 263.500Z" fill="#FFFFFF" fill-opacity="0.72"/>
+<path id="Kocka jobb" d="M213 244.500L196.500 254V273L213 263.500Z" fill="#FFFFFF" fill-opacity="0.42"/>
+</g>
+</svg>
