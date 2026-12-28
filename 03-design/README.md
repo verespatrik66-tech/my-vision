@@ -14,6 +14,12 @@ A szem a látásmódra utal, a közepén lévő kocka a 3D-re.
 - Főoldal, Rólam, Projektek (2 oldal), Kapcsolat
 - 8 projektoldal: Szalai-Requiem, Kuromi X Monster, Szolnok Agora, Beton Hofi, Valorant, Cyber Tokyo, Filo-Sír, Moto-Frozen
 
+![Nyitólap, Főoldal, Rólam, Projektek és Kapcsolat](kepek/kepernyok.png)
+
+![Szalai-Requiem, Kuromi X Monster, Szolnok Agora, Beton Hofi](kepek/projektek-1.png)
+
+![Moto-Frozen, Valorant, Cyber Tokyo, Filo-Sír](kepek/projektek-2.png)
+
 ## Stílus
 
 | Elem | Érték |

@@ -2,6 +2,8 @@
 
 Az app felépítését FigJamben rajzoltam meg: [FigJam-tábla](https://www.figma.com/board/z3g5p1HpLP6uP5Oqb83A12/Untitled)
 
+![A FigJam-tábla: az app felépítése](kepek/figjam-tabla.png)
+
 ## A portfólió felépítése
 
 - **Főoldal**
