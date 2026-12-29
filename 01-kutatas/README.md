@@ -1,6 +1,6 @@
 # Kutatás
 
-**Állapot:** a terv kész, az interjúk még nem készültek el.
+**Állapot:** a terv és a [hasonló appok összehasonlítása](hasonlo-appok.md) kész, az interjúk még nem készültek el.
 
 ## Mit szeretnék megtudni?
 
