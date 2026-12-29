@@ -2,7 +2,11 @@
 
 ## Bevezető
 
-„Egy portfólióapp tervén dolgozom. Nem téged tesztellek, hanem a tervet, úgyhogy nincs rossz válasz. Jegyzetelhetek közben? A neved nem kerül bele.”
+Az elején elmondom:
+
+- egy portfólióapp tervéhez kérek véleményt
+- az is segít, ha valami nem tetszik
+- jegyzetelek, de név nélkül
 
 ## Kérdések
 
