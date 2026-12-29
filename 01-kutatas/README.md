@@ -1,27 +1,28 @@
 # Kutatás
 
-**Állapot:** a terv és a [hasonló appok összehasonlítása](hasonlo-appok.md) kész, az interjúk még nem készültek el.
+**Állapot:** a terv és a [hasonló appok összehasonlítása](hasonlo-appok.md) kész, a tesztek még nem készültek el.
 
 ## Mit szeretnék megtudni?
 
-1. Hol és hogyan mutatják meg az alkotók a munkáikat most?
-2. Mi nehéz nekik egy portfólió elkészítésében?
-3. Mit néz meg először az, aki más portfólióját nyitja meg?
-4. Érthető-e a My Vision prototípusa magyarázat nélkül?
+1. Milyen gyorsan találom meg mások munkáit a hasonló appokban, és mi működik bennük jól?
+2. Kiderül-e a My Vision nyitólapjából, mire való az app?
+3. Eligazodik-e benne magyarázat nélkül valaki, aki nem alkotó?
 
 ## Kikkel?
 
-3–5 emberrel: olyanokkal, akik maguk is alkotnak (például évfolyamtársak), és legalább eggyel, aki csak nézi mások munkáit.
+2–3 családtaggal, akik nem alkotók. Ők a nézők szerepében próbálják ki az appot, vagyis a „Nézd meg mások munkáit” utat.
+
+Az alkotói oldalt a saját tapasztalatom alapján vizsgálom 3D artistként, a hasonló appok összehasonlításában.
 
 ## Hogyan?
 
-Egy beszélgetés körülbelül 15 perc:
+Egy teszt 5–10 perc:
 
-1. **Interjú (10 perc):** az [interjúkérdések](interju-kerdesek.md) alapján.
-2. **Prototípus-teszt (5 perc):** a résztvevő a telefonos prototípusban old meg három feladatot.
+1. **Rövid beszélgetés:** a [kérdések](interju-kerdesek.md) alapján.
+2. **Prototípus-teszt:** a résztvevő a kattintható prototípusban old meg négy feladatot, segítség nélkül.
 
-Minden beszélgetésről külön jegyzet készül a [sablon](jegyzet-sablon.md) alapján. Nevek helyett R1, R2, R3 jelölést használok.
+Minden tesztről külön jegyzet készül a [sablon](jegyzet-sablon.md) alapján. Nevek helyett R1, R2, R3 jelölést használok.
 
 ## Eredmények
 
-Az interjúk után kerülnek ide: mi ismétlődött, mi lepett meg, és mit változtatok miatta a terven.
+A tesztek után kerülnek ide: mi ismétlődött, mi lepett meg, és mit változtatok miatta a terven.

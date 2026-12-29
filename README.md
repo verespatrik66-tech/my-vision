@@ -27,7 +27,7 @@ Ebből lett a My Vision. Az első portfólió benne a sajátom, ezen próbálom 
 
 | Mappa | Mi van benne? |
 | --- | --- |
-| [`01-kutatas`](01-kutatas) | Kutatási terv, interjúkérdések, jegyzetsablon |
+| [`01-kutatas`](01-kutatas) | Kutatási terv, hasonló appok, interjúkérdések, jegyzetsablon |
 | [`02-tervezes`](02-tervezes) | Az app felépítése a FigJam-tábla alapján |
 | [`03-design`](03-design) | Képernyők, stílus, logó |
 
@@ -35,9 +35,9 @@ Ebből lett a My Vision. Az első portfólió benne a sajátom, ezen próbálom 
 
 - [x] Az app felépítése FigJamben
 - [x] Képernyők és kattintható prototípus Figmában
-- [ ] Felhasználói interjúk
+- [ ] Tesztek családtagokkal
 - [ ] Portfóliókészítő képernyő
-- [ ] A terv javítása az interjúk alapján
+- [ ] A terv javítása a tesztek alapján
 
 ## Eszközök
 

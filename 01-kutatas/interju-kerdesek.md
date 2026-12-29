@@ -8,26 +8,21 @@ Az elején elmondom:
 - az is segít, ha valami nem tetszik
 - jegyzetelek, de név nélkül
 
-## Kérdések
+## Előtte
 
-1. Milyen munkákat készítesz, vagy milyeneket szoktál nézegetni?
-2. Hol mutattad meg legutóbb valakinek egy munkádat? Hogyan zajlott?
-3. Van portfóliód? Ha igen, hogyan készült? Ha nincs, miért nincs?
-4. Mi volt benne a legnehezebb vagy a legidegesítőbb?
-5. Amikor valaki más portfólióját nyitod meg, mit nézel meg először?
-6. Mikor szoktál bezárni egy portfóliót?
-7. Telefonon vagy számítógépen nézel inkább ilyeneket?
+1. Szoktál a telefonodon képeket, videókat vagy mások munkáit nézegetni? Hol?
+2. Ha egy grafikust vagy 3D-st keresnél, például egy logóhoz, hogyan kezdenél hozzá?
 
 ## Prototípus-teszt
 
-A résztvevő hangosan mondja, mire gondol. Nem segítek neki.
+Odaadom a telefont, és figyelek. Nem segítek.
 
-1. „Nézd meg valaki más munkáit.”
-2. „Keresd meg a Valorant projektet, aztán menj vissza a listához.”
-3. „Derítsd ki, milyen programokat használ az alkotó.”
+1. Mit gondolsz, mire való ez az app? (Csak a nyitólapot látja.)
+2. Nézd meg valaki munkáit.
+3. Keresd meg a Valorant projektet, aztán menj vissza a listához.
+4. Derítsd ki, hogyan tudnál írni az alkotónak.
 
-## Lezárás
+## Utána
 
-- Mi volt a legzavaróbb?
-- Mi hiányzott?
-- Használnád ezt a saját munkáidhoz? Miért?
+1. Mi volt zavaró vagy nehéz?
+2. Mi tetszett?
