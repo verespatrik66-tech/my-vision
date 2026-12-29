@@ -1,6 +1,6 @@
 # Kutatás
 
-**Állapot:** a terv és a [hasonló appok összehasonlítása](hasonlo-appok.md) kész, a tesztek még nem készültek el.
+**Állapot:** a terv és a [hasonló appok összehasonlítása](hasonlo-appok.md) kész, két teszt elkészült.
 
 ## Mit szeretnék megtudni?
 
@@ -25,4 +25,22 @@ Minden tesztről külön jegyzet készül a [sablon](jegyzet-sablon.md) alapján
 
 ## Eredmények
 
-A tesztek után kerülnek ide: mi ismétlődött, mi lepett meg, és mit változtatok miatta a terven.
+Két emberrel teszteltem: [R1](teszt-r1.md) 25 év alatti, [R2](teszt-r2.md) 50 év feletti.
+
+### Ami jól működött
+
+- Mindketten gyorsan eljutottak az alkotók munkáihoz és a Valorant projekthez.
+- Mindketten megtalálták, hol lehet írni az alkotónak.
+
+### Ami nem volt egyértelmű
+
+- **Mire való az app?** Mindketten tervezőappnak vagy 3D tervezőoldalnak gondolták.
+- **A felső menüt nem használták.** R1 a Kapcsolat gomb helyett végiglépkedett az oldalakon, és a menüt meg a vissza gombot túl fentinek érezte.
+
+### Mit javítanék?
+
+1. A nyitólapra egy rövid mondat kerülne arról, hogy ez portfólióapp.
+2. A menü és a vissza gomb lejjebb kerülne.
+3. A Kapcsolat gomb feltűnőbb lenne.
+
+Két teszt kevés ahhoz, hogy mindenkire igaz legyen, de megmutatta, mi nem egyértelmű. A következő körben alkotókkal is kipróbálnám.
