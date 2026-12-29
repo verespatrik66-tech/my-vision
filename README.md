@@ -19,6 +19,7 @@ Ebből lett a My Vision. Az első portfólió benne a sajátom, ezen próbálom 
 ## A koncepció
 
 - **Nyitólap:** az app logója és két út. „Készítsd el a saját portfóliód” vagy „Nézd meg mások munkáit”.
+- **Alkotók:** a „Nézd meg mások munkáit” gomb ide visz. Most a saját profilom és négy kitalált mintaprofil van rajta.
 - **Portfólió:** főoldal, bemutatkozás, projektek és kapcsolat.
 - **Projektoldal:** minden projekt ugyanúgy épül fel: képek vagy videók, rövid leírás, vissza gomb.
 - **Egyszerű kinézet:** fehér háttér és fekete gombok, hogy a munkák színei érvényesüljenek.

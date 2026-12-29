@@ -24,4 +24,5 @@ Az app felépítését FigJamben rajzoltam meg: [FigJam-tábla](https://www.figm
 
 - Az app kapott egy nyitólapot és nevet: My Vision.
 - A Főoldalra került egy „menü” gomb, ami a nyitólapra visz.
+- Bekerült az Alkotók oldal, ahol több alkotó portfóliója közül lehet választani.
 - A projektek „vissza” gombja a projektlistára visz, nem a Főoldalra, hogy könnyebb legyen a következő munkát megnézni.
